@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./favicon/nuage.png" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- FONT Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Kit -->
+    <script
+      src="https://kit.fontawesome.com/0acb75a9e8.js"
+      crossorigin="anonymous"
+    ></script>
+    <script defer src="./js/weatherCard.js"></script>
+    <script defer src="./js/app.js"></script>
+    <title>Instant Weather</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-left">
+        <h1>INSTANT WEATHER</h1>
+      </div>
+      <div class="header-right">
+        <p class="header-subtitle">
+          Consultez la météo locale en quelques secondes
+        </p>
+        <p class="header-description">
+          Entrez votre code postal et sélectionnez votre commune pour obtenir
+          les prévisions du jour.
+        </p>
+      </div>
+    </header>
+    <main>
+      <section id="cityForm">
+        <form id="cityForm_form" action="dummy">
+          <label for="code-postal">Saisissez un code postal</label>
+          <input
+            type="text"
+            id="code-postal"
+            placeholder="Entrez un code postal..."
+          />
+          <label
+            for="communeSelect"
+            class="sr-only"
+            aria-label="Choix de la commune"
+            >Sélectionnez la commune</label
+          >
+          <!-- AJOUTER CES ÉLÉMENTS DANS LE FORMULAIRE -->
+
+          <label for="daysSelect">
+            <i class="fa-solid fa-calendar-days"></i>
+            Nombre de jours
+          </label>
+
+          <select id="daysSelect">
+            <option value="1">1 jour</option>
+            <option value="2">2 jours</option>
+            <option value="3">3 jours</option>
+            <option value="4">4 jours</option>
+            <option value="5">5 jours</option>
+            <option value="6">6 jours</option>
+            <option value="7">7 jours</option>
+          </select>
+
+          <div class="optionsContainer">
+            <label>
+              <input type="checkbox" id="latitudeCheck" />
+              Latitude
+            </label>
+
+            <label>
+              <input type="checkbox" id="longitudeCheck" />
+              Longitude
+            </label>
+
+            <label>
+              <input type="checkbox" id="rainCheck" />
+              Cumul pluie
+            </label>
+
+            <label>
+              <input type="checkbox" id="windCheck" />
+              Vent moyen
+            </label>
+
+            <label>
+              <input type="checkbox" id="windDirectionCheck" />
+              Direction vent
+            </label>
+          </div>
+
+          <select id="communeSelect"></select>
+        </form>
+        <button id="validationButton">Valider</button>
+      </section>
+      <section id="weatherInformation">
+        <!-- Ajouter les informations météo ici -->
+      </section>
+    </main>
+  </body>
+</html>
