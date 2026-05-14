@@ -1,6 +1,6 @@
-# SkyCast Weather App
 
-## Projet JavaScript – Application Météorologique Interactive
+
+# Projet JavaScript – Application Météorologique Interactive
 
 👨‍💻 Réalisé par :
 
