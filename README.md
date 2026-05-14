@@ -8,7 +8,8 @@
 - Ibrahim Dialo
 
 📝 Lien du projet :
-https://github.com/amirriazi/skycast-weather-app
+ https://amir76-cell.github.io/projet-instant-weather/
+
 
 ---
 
